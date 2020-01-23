@@ -26,3 +26,9 @@ DATABASES = {
     }
 }
 
+### use Migrate to create stufe in database
+* py manage.py migrate
+
+### Model filds info 
+* https://docs.djangoproject.com/en/3.0/ref/models/fields/
+
