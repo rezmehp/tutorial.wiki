@@ -1,3 +1,3 @@
-* PostgreSQL Database Download
+### PostgreSQL Database Download
 
-https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
+* https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
